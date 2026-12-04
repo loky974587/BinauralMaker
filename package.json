@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "lamejs": "^1.2.1",
-    "primeicons": "^7.0.0",
+    "primeicons": "^8.1.0",
     "primereact": "^10.9.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
