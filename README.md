@@ -33,9 +33,9 @@ npm run build
 firebase deploy --only hosting
 ```
 
-## Déploiement automatique via GitHub Actions
+## Déploiement via GitHub Actions
 
-Un workflow est inclus dans `.github/workflows/deploy-firebase.yml` et déploie automatiquement sur Firebase Hosting à chaque merge/push sur `main`.
+Un workflow est inclus dans `.github/workflows/deploy-firebase.yml` : il compile l’application à chaque push sur `main` et la déploie sur Firebase Hosting à la publication d’une release GitHub.
 
 Secrets GitHub à configurer dans le repository :
 
